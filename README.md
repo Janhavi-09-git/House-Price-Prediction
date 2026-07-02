@@ -107,15 +107,9 @@ Evaluation Metrics:
 
 > Replace the values above with your actual results.
 
----
-
 ## 📈 Model Comparison
 
-Save the chart below as `images/model_comparison.png` and include it in your repository.
-
-```markdown
 ![Model Comparison](images/model_comparison.png)
-```
 
 ---
 
@@ -123,17 +117,17 @@ Save the chart below as `images/model_comparison.png` and include it in your rep
 
 ### Correlation Heatmap
 
-```markdown
 ![Correlation Heatmap](images/correlation_heatmap.png)
-```
 
 ### Sale Price Distribution
 
-```markdown
 ![Sale Price Distribution](images/saleprice_distribution.png)
-```
 
----
+### Living Area vs Sale Price
+
+![Living Area vs Sale Price](images/livingarea_vs_saleprice.png)
+
+
 
 ## 💡 Key Insights
 
